@@ -8,7 +8,7 @@ An end-to-end machine learning project that predicts an individual's **creditwor
 ![Dashboard Overview](screenshots/overview.png)
 
 ## Live Demo
-[Open the app](PASTE-STREAMLIT-LINK-HERE) | [Demo video](PASTE-LINKEDIN-VIDEO-LINK-HERE)
+[Open the app](https://codealphacreditscoringmodel-hkrjoccbfgmujnnuuuncfl.streamlit.app/) | [Demo video](PASTE-LINKEDIN-VIDEO-LINK-HERE)
 
 ## Problem
 Banks must decide whether to approve a loan. Approving a bad customer costs far more than rejecting a good one, so this project optimises not only accuracy but also a **business cost**.
